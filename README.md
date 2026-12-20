@@ -8,7 +8,6 @@
 </p>
 
 <p align="center">
-  <b>田口 将伍</b>　<sub>東京電機大学 情報システム工学科 · 28卒</sub>
 </p>
 
 <p align="center">
