@@ -18,5 +18,10 @@
 </p>
 
 <p align="center">
-  <a href="https://shogo-one.vercel.app/">Portfolio ↗</a>　 <a href="https://github.com/jcm2bd9rn5-cyber/strive-engineering-showcase">Strive Code ↗</a>　 <a href="mailto:jcm2bd9rn5@privaterelay.appleid.com">Contact ↗</a>
+  <sub><b><a href="https://shogo-one.vercel.app/news/geek-exhibition-2026">Strive</a></b> &nbsp;技育展2026 <b>決勝大会出場</b></sub><br />
+  <sub><b><a href="https://shogo-one.vercel.app/projects/gurumeet">GuruMeet</a></b> &nbsp;技育CAMP 2026 <b>サポーターズ賞受賞</b></sub>
+</p>
+
+<p align="center">
+  <a href="https://shogo-one.vercel.app/">Portfolio ↗</a> &nbsp;<a href="https://github.com/jcm2bd9rn5-cyber/strive-engineering-showcase">Strive Code ↗</a> &nbsp;<a href="mailto:jcm2bd9rn5@privaterelay.appleid.com">Contact ↗</a>
 </p>
