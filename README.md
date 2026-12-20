@@ -7,9 +7,9 @@
   </a>
 </p>
 
-<p align="center">
-  <b>東京電機大学</b> 情報システム工学科 <code>28卒</code>
-</p>
+<h1 align="center">東京電機大学 28卒</h1>
+
+<h3 align="center">システムデザイン工学部<br />情報システム工学科</h3>
 
 <p align="center">
   <a href="https://shogo-one.vercel.app/projects/strive"><picture>
@@ -23,8 +23,18 @@
 </p>
 
 <p align="center">
-  <sub><a href="https://shogo-one.vercel.app/">Portfolio ↗</a> ·
+  <a href="https://github.com/jcm2bd9rn5-cyber/construction-drawing-intelligence"><picture>
+      <source media="(max-width: 767px)" srcset="assets/drawing-search-sm.webp" />
+      <img width="47%" src="assets/drawing-search.webp" alt="Drawing RAG — 建設図面を検索し、回答の根拠を元のPDFで確認できるプロトタイプ。公開コードを開く" />
+    </picture></a>&nbsp;
+  <a href="docs/projects.md"><picture>
+      <source media="(max-width: 767px)" srcset="assets/nolune-prototype-sm.webp" />
+      <img width="47%" src="assets/nolune-prototype.webp" alt="Nolune — SwiftUIとAVFoundationで試作したチェキ風カメラ。開発休止中。作品一覧を開く" />
+    </picture></a>
+</p>
+
+<p align="center">
+  <a href="https://shogo-one.vercel.app/">Portfolio ↗</a> ·
   <a href="https://github.com/jcm2bd9rn5-cyber/strive-engineering-showcase">Strive Code ↗</a> ·
-  <a href="https://github.com/jcm2bd9rn5-cyber/construction-drawing-intelligence">図面検索 ↗</a> ·
-  <a href="mailto:jcm2bd9rn5@privaterelay.appleid.com">Contact ↗</a></sub>
+  <a href="mailto:jcm2bd9rn5@privaterelay.appleid.com">Contact ↗</a>
 </p>
