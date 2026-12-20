@@ -8,18 +8,18 @@
 </p>
 
 <p align="center">
-  <a href="https://shogo-one.vercel.app/projects/strive">
-    <picture>
+  <b>東京電機大学</b> 情報システム工学科 <code>28卒</code>
+</p>
+
+<p align="center">
+  <a href="https://shogo-one.vercel.app/projects/strive"><picture>
       <source media="(max-width: 767px)" srcset="assets/strive-feature-sm.webp" />
-      <img width="49%" src="assets/strive-feature.webp" alt="Strive — 個人開発の筋トレ記録アプリ。技育展2026 決勝大会出場、登壇時点で累計1,600DL超。トレーニングの分析画面" />
-    </picture>
-  </a>
-  <a href="https://shogo-one.vercel.app/projects/gurumeet">
-    <picture>
+      <img width="47%" src="assets/strive-feature.webp" alt="Strive — 個人開発の筋トレ記録アプリ。技育展2026 決勝大会出場、登壇時点で累計1,600DL超。トレーニングの分析画面" />
+    </picture></a>&nbsp;
+  <a href="https://shogo-one.vercel.app/projects/gurumeet"><picture>
       <source media="(max-width: 767px)" srcset="assets/gurumeet-feature-sm.webp" />
-      <img width="49%" src="assets/gurumeet-feature.webp" alt="GuruMeet — スワイプ投票でお店を決めるアプリ。フロントエンドを担当。技育CAMP 2026 サポーターズ賞受賞" />
-    </picture>
-  </a>
+      <img width="47%" src="assets/gurumeet-feature.webp" alt="GuruMeet — スワイプ投票でお店を決めるアプリ。フロントエンドを担当。技育CAMP 2026 サポーターズ賞受賞" />
+    </picture></a>
 </p>
 
 <p align="center">
